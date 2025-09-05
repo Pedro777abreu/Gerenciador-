@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Finanças</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <span class="logo">💰</span>
+            <h1>Gerenciador de Finanças</h1>
+        </div>
+        
+        <h2>Tabela do F</h2>
+        <form id="debtor-form">
+            <h2>Adicionar Novo Devedor</h2>
+            <div class="form-group">
+                <label for="name">Nome da Pessoa:</label>
+                <input type="text" id="name" required>
+            </div>
+            <div class="form-group">
+                <label for="product">Produto/Serviço:</label>
+                <input type="text" id="product" required>
+            </div>
+            <div class="form-group">
+                <label for="amount">Valor Devido:</label>
+                <input type="number" id="amount" step="0.01" required>
+            </div>
+            <div class="form-group">
+                <label for="date">Data de Pagamento (máx.):</label>
+                <input type="date" id="date" required>
+            </div>
+            <button type="submit" class="btn">Adicionar</button>
+        </form>
+
+        <div class="lists-container">
+            <div class="debtors-list">
+                <h2>A Receber <span id="debtor-count"></span></h2>
+                <ul id="debtors-ul">
+                    </ul>
+            </div>
+            
+            <div class="paid-list">
+                <h2>Recebidos <span id="paid-count"></span></h2>
+                <ul id="paid-ul">
+                    </ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
